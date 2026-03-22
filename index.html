@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshaya | Creative Resume</title>
+  <meta name="description" content="Akshaya's creative resume website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #fff7fb;
+      --bg-soft: #fff1f6;
+      --pink: #ff72aa;
+      --pink-dark: #e95192;
+      --pink-light: #ffd9e9;
+
+      --matcha: #b8d8b0;
+      --matcha-dark: #7ca97c;
+      --matcha-light: #eaf6e6;
+
+      --cream: #fffdfd;
+      --text: #4f3644;
+      --muted: #7c6772;
+
+      --card: rgba(255, 255, 255, 0.74);
+      --border: rgba(255, 114, 170, 0.18);
+      --green-border: rgba(124, 169, 124, 0.22);
+
+      --shadow: 0 10px 30px rgba(220, 119, 164, 0.14);
+      --shadow-soft: 0 10px 30px rgba(124, 169, 124, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background:
+        radial-gradient(circle at 12% 12%, rgba(255, 210, 232, 0.45) 0%, transparent 22%),
+        radial-gradient(circle at 82% 18%, rgba(208, 234, 201, 0.42) 0%, transparent 24%),
+        radial-gradient(circle at 78% 76%, rgba(255, 226, 239, 0.34) 0%, transparent 22%),
+        radial-gradient(circle at 18% 82%, rgba(219, 240, 212, 0.34) 0%, transparent 24%),
+        linear-gradient(135deg, #fffafc 0%, #fff4f8 45%, #f8fff7 100%);
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      opacity: 0.16;
+      z-index: 0;
+      font-size: 22px;
+      animation: floaty 10s ease-in-out infinite;
+    }
+
+    .s1 {
+      top: 8%;
+      left: 5%;
+      animation-delay: 0s;
+      color: var(--pink-dark);
+    }
+
+    .s2 {
+      top: 20%;
+      right: 8%;
+      animation-delay: 1.5s;
+      color: var(--matcha-dark);
+    }
+
+    .s3 {
+      top: 52%;
+      left: 4%;
+      animation-delay: 3s;
+      color: var(--pink-dark);
+    }
+
+    .s4 {
+      bottom: 15%;
+      right: 6%;
+      animation-delay: 4.5s;
+      color: var(--matcha-dark);
+    }
+
+    .s5 {
+      bottom: 7%;
+      left: 12%;
+      animation-delay: 2.2s;
+      color: var(--pink-dark);
+    }
+
+    @keyframes floaty {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-16px) rotate(8deg);
+      }
+    }
+
+    .container {
+      width: min(1150px, 92%);
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 250, 252, 0.68);
+      border-bottom: 1px solid rgba(255, 114, 170, 0.10);
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .logo {
+      font-family: 'Gaegu', cursive;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--pink-dark);
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--matcha-dark);
+      transform: translateY(-1px);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 70px 0 50px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 14px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--green-border);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      color: var(--matcha-dark);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 18px;
+    }
+
+    .jp {
+      font-family: 'Gaegu', cursive;
+      letter-spacing: 1px;
+      font-size: 1.05rem;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 5vw, 5rem);
+      line-height: 0.95;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .wiggle span {
+      display: inline-block;
+      animation: wiggle 2.4s ease-in-out infinite;
+    }
+
+    .wiggle span:nth-child(2) {
+      animation-delay: 0.08s;
+    }
+
+    .wiggle span:nth-child(3) {
+      animation-delay: 0.16s;
+    }
+
+    .wiggle span:nth-child(4) {
+      animation-delay: 0.24s;
+    }
+
+    .wiggle span:nth-child(5) {
+      animation-delay: 0.32s;
+    }
+
+    .wiggle span:nth-child(6) {
+      animation-delay: 0.4s;
+    }
+
+    .wiggle span:nth-child(7) {
+      animation-delay: 0.48s;
+    }
+
+    @keyframes wiggle {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      20% {
+        transform: translateY(-3px) rotate(-4deg);
+      }
+
+      40% {
+        transform: translateY(2px) rotate(3deg);
+      }
+
+      60% {
+        transform: translateY(-2px) rotate(-2deg);
+      }
+
+      80% {
+        transform: translateY(1px) rotate(2deg);
+      }
+    }
+
+    .hero h1 .soft {
+      color: var(--pink-dark);
+      font-family: 'Gaegu', cursive;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 620px;
+      margin-bottom: 24px;
+    }
+
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--green-border);
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.25s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--pink), var(--pink-dark));
+      color: white;
+      box-shadow: 0 12px 26px rgba(233, 81, 146, 0.22);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.82);
+      color: var(--text);
+      border-color: var(--green-border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      color: var(--matcha-dark);
+    }
+
+    .hero-images {
+      position: relative;
+      min-height: 520px;
+    }
+
+    .photo-card {
+      position: absolute;
+      width: 260px;
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 12px 12px 18px;
+      box-shadow: var(--shadow);
+      transform: rotate(-4deg);
+      animation: fadeSlide 1.1s ease forwards;
+      opacity: 0;
+    }
+
+    .photo-card:nth-child(odd) {
+      border-color: var(--green-border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      border-radius: 18px;
+      display: block;
+      background: linear-gradient(135deg, #ffe1ee, #edf8ea);
+    }
+
+    .photo-card p {
+      margin-top: 10px;
+      font-family: 'Gaegu', cursive;
+      color: var(--pink-dark);
+      font-size: 1.15rem;
+      text-align: center;
+    }
+
+    .photo-1 {
+      top: 30px;
+      left: 30px;
+      animation-delay: 0.3s;
+    }
+
+    .photo-2 {
+      top: 180px;
+      right: 10px;
+      transform: rotate(6deg);
+      animation-delay: 0.7s;
+    }
+
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(24px) rotate(-2deg);
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    .sticker {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--green-border);
+      border-radius: 18px;
+      padding: 10px 14px;
+      box-shadow: var(--shadow-soft);
+      font-family: 'Gaegu', cursive;
+      color: var(--matcha-dark);
+    }
+
+    .sticker.one {
+      top: 0;
+      right: 34px;
+      transform: rotate(8deg);
+    }
+
+    .sticker.two {
+      bottom: 24px;
+      left: 0;
+      transform: rotate(-8deg);
+    }
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3vw, 3rem);
+      font-family: 'Gaegu', cursive;
+      color: var(--pink-dark);
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      max-width: 700px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      padding: 28px;
+    }
+
+    .about-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+    }
+
+    .card p+p {
+      margin-top: 16px;
+    }
+
+    .mini-note {
+      background: linear-gradient(180deg, rgba(255, 248, 251, 0.95), rgba(237, 248, 234, 0.9));
+      border: 1px dashed rgba(124, 169, 124, 0.35);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .mini-note h3 {
+      font-family: 'Gaegu', cursive;
+      color: var(--matcha-dark);
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+
+    .skill-grid,
+    .fun-grid,
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .skill-card,
+    .fun-card,
+    .project-card,
+    .experience-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 24px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .skill-card:nth-child(even),
+    .fun-card:nth-child(even),
+    .project-card:nth-child(even),
+    .experience-card:nth-child(even) {
+      border-color: var(--green-border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .skill-card:hover,
+    .fun-card:hover,
+    .project-card:hover,
+    .experience-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 35px rgba(220, 119, 164, 0.16);
+    }
+
+    .skill-card:nth-child(even):hover,
+    .fun-card:nth-child(even):hover,
+    .project-card:nth-child(even):hover,
+    .experience-card:nth-child(even):hover {
+      box-shadow: 0 16px 35px rgba(124, 169, 124, 0.16);
+    }
+
+    .skill-card h3,
+    .fun-card h3,
+    .project-card h3,
+    .experience-card h3 {
+      color: var(--pink-dark);
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+
+    .skill-card:nth-child(even) h3,
+    .fun-card:nth-child(even) h3,
+    .project-card:nth-child(even) h3 {
+      color: var(--matcha-dark);
+    }
+
+    .experience-wrap {
+      display: grid;
+      gap: 22px;
+    }
+
+    .timeline {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      color: var(--matcha-dark);
+      background: #f7fcf5;
+      border: 1px solid var(--green-border);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    li+li {
+      margin-top: 8px;
+    }
+
+    .project-card a,
+    .contact-card a,
+    footer a {
+      color: var(--pink-dark);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .project-card a:hover,
+    .contact-card a:hover,
+    footer a:hover {
+      text-decoration: underline;
+      color: var(--matcha-dark);
+    }
+
+    .contact-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 24px;
+    }
+
+    .contact-card:last-child {
+      border-color: var(--green-border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .contact-links {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .contact-links a {
+      display: block;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--green-border);
+      padding: 14px 16px;
+      border-radius: 16px;
+      text-decoration: none;
+      color: var(--text);
+      transition: 0.25s ease;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .contact-links a:hover {
+      transform: translateX(4px);
+      color: var(--matcha-dark);
+    }
+
+    .hobby-card img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, #ffe3ef, #edf8ea);
+      display: block;
+    }
+
+    .hobby-card img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, #ffe3ef, #edf8ea);
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 16px 50px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .tiny-jp {
+      font-family: 'Gaegu', cursive;
+      color: var(--matcha-dark);
+      display: block;
+      margin-top: 8px;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 980px) {
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid,
+      .skill-grid,
+      .fun-grid,
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-top: 50px;
+      }
+
+      .hero-images {
+        min-height: 560px;
+      }
+
+      .photo-1 {
+        left: 10px;
+      }
+
+      .photo-2 {
+        right: 10px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      h1 {
+        line-height: 1.05;
+      }
+
+      .hero-images {
+        min-height: 510px;
+      }
+
+      .photo-card {
+        width: 220px;
+      }
+
+      .photo-card img {
+        height: 270px;
+      }
+
+      .photo-1 {
+        top: 25px;
+        left: 0;
+      }
+
+      .photo-2 {
+        top: 190px;
+        right: 0;
+      }
+
+      .buttons,
+      .hero-points,
+      .nav-links {
+        gap: 10px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="sparkle s1">✦</div>
+  <div class="sparkle s2">♡</div>
+  <div class="sparkle s3">✿</div>
+  <div class="sparkle s4">✦</div>
+  <div class="sparkle s5">୨୧</div>
+
+  <nav>
+    <div class="container nav-wrap">
+      <div class="logo">Akshaya ♡</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#project">Project</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="tag jp">創造 • 创造 • Schaffen • सृजन • సృష్టి</div>
+
+        <h1>
+          Hi, I’m
+          <span class="soft wiggle">
+            <span>A</span><span>k</span><span>s</span><span>h</span><span>a</span><span>y</span><span>a</span>
+          </span>
+        </h1>
+
+        <p>
+          I work on content, editing, web design, and creative digital projects.
+          I enjoy building things that are both functional and visually engaging.
+        </p>
+
+        <div class="hero-points">
+          <div class="pill">🎥 Video Editing</div>
+          <div class="pill">📱 Social Media</div>
+          <div class="pill">💻 Web Design</div>
+          <div class="pill">🧠 ThinkFlow Founder</div>
+          <div class="pill">✨ Creative Coding</div>
+        </div>
+
+        <div class="buttons">
+          <a href="#contact" class="btn btn-primary">Let’s connect</a>
+          <a href="#project" class="btn btn-secondary">See my project</a>
+        </div>
+      </div>
+
+      <div class="hero-images">
+
+        <div class="photo-card photo-1">
+          <img src="IMG_7680.JPEG" alt="Akshaya portrait one" />
+
+        </div>
+
+        <div class="photo-card photo-2">
+          <img src="IMG_8354.JPEG" alt="Akshaya portrait two" />
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-sub">
+        A resume website that reflects both my skills and my interests.
+      </p>
+
+      <div class="about-grid">
+        <div class="card">
+          <p>
+            I’ve been working with digital content, editing, and web-related tasks since 8th grade, when I started
+            interning at my dad’s company.
+          </p>
+
+          <p>
+            My role involved website maintenance, social media support, and content creation, including filming and
+            editing videos. This gave me early exposure to how digital presence and marketing work in real business
+            settings.
+          </p>
+
+          <p>
+            Over time, I developed an interest in both the creative and technical sides of the internet. I’m comfortable
+            with HTML, CSS, and JavaScript, and I enjoy building and designing web pages. I’m still learning, but I like
+            improving my skills through hands-on projects.
+          </p>
+
+          <p>
+            Currently, I’m balancing school, my internship, and building my own project, ThinkFlowLearning.
+          </p>
+
+          <p>
+            Outside of that, I enjoy drawing, reading, learning new languages, and exploring different creative ideas.
+          </p>
+        </div>
+
+        <div class="card mini-note">
+          <h3>Profile</h3>
+          <p><strong>Name:</strong> Akshaya Pemmaraju</p>
+          <p><strong>Interests:</strong> Content creation, web design, social media, editing</p>
+          <p><strong>Current Project:</strong> ThinkFlowLearning.com</p>
+          <p><strong>Skills Focus:</strong> Digital content, front-end basics, creative communication</p>
+          <span class="tiny-jp">創造 • 创造 • Schaffen • सृजन • సృష్టి</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">What I Do</h2>
+      <p class="section-sub">
+        The areas I’ve worked in and the skills I continue to build through practice and projects.
+      </p>
+
+      <div class="skill-grid">
+        <div class="skill-card">
+          <h3>🎬 Video Editing</h3>
+          <p>
+            I edit videos for social media and creative content, focusing on pacing, visuals, and overall presentation.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h3>📸 Photo Editing</h3>
+          <p>
+            I enjoy working on visual content and creating edits that feel clean, polished, and well put together.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h3>📱 Social Media Content</h3>
+          <p>
+            I’ve worked on content support, posting, and creative marketing tasks for digital platforms.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h3>💻 Website Maintenance</h3>
+          <p>
+            I’ve helped update and maintain websites, and I’m comfortable working with web pages and layouts.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h3>🧠 Coding & Web Design</h3>
+          <p>
+            I know HTML, CSS, and JavaScript, and I enjoy building simple websites and experimenting with design.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h3>🎨 Creative Direction</h3>
+          <p>
+            I like thinking through visuals, page layouts, content ideas, and how to make digital projects feel
+            cohesive.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-sub">
+        Early experience that helped me build practical skills in content, digital work, and web-related tasks.
+      </p>
+
+      <div class="experience-wrap">
+        <div class="experience-card">
+          <div class="timeline">Since 8th Grade – Present</div>
+          <h3>Intern • Leverage Science And Technologies Ltd.</h3>
+          <ul>
+            <li>Worked on website maintenance and updates.</li>
+            <li>Supported social media handling and digital content tasks.</li>
+            <li>Filmed and edited videos for content and promotional use.</li>
+            <li>Assisted with creative and marketing-related work when needed.</li>
+            <li>Gained exposure to how digital communication supports business operations.</li>
+          </ul>
+        </div>
+
+        <div class="experience-card">
+          <div class="timeline">Ongoing</div>
+          <h3>Creative Work & Personal Projects</h3>
+          <ul>
+            <li>Edit videos and photos regularly for creative and digital content.</li>
+            <li>Build and customise simple web pages and personal projects.</li>
+            <li>Explore design, layout, and content presentation through hands-on practice.</li>
+            <li>Continue learning by experimenting with real projects and ideas.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="project">
+    <div class="container">
+      <h2 class="section-title">Project Spotlight</h2>
+      <p class="section-sub">
+        A project I recently started and am currently developing.
+      </p>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>🚀 Founder — ThinkFlowLearning.com</h3>
+          <p>
+            ThinkFlowLearning is a project focused on improving how people learn by helping identify gaps in
+            understanding.
+          </p>
+          <p>
+            The idea is to make learning feel clearer and more approachable through step-by-step support.
+          </p>
+          <p>
+            It is currently in an early stage, so I am building, testing, and developing it as I learn.
+          </p>
+          <p style="margin-top: 14px;">
+            <a href="https://thinkflowlearning.com" target="_blank">Visit ThinkFlowLearning ↗</a>
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>💡 What I’m Exploring</h3>
+          <p>
+            Through this project, I’m combining my interest in digital design, content, websites, and creative problem
+            solving.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>🛠 Skills Used</h3>
+          <p>
+            Website building, design thinking, content development, and ongoing experimentation with ideas and
+            structure.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <div class="container">
+      <h2 class="section-title">Hobbies & Interests</h2>
+      <p class="section-sub">
+        A few things I enjoy outside of work and projects.
+      </p>
+
+      <div class="fun-grid">
+        <div class="fun-card hobby-card">
+          <img src="7A8C7FBA-5ED5-4BBE-8F61-40287F7F8041.JPG" alt="Drawing hobby image">
+          <h3>🎨 Drawing</h3>
+          <p>
+            I enjoy drawing and using it as a creative outlet. It helps me think visually and stay connected to design.
+          </p>
+        </div>
+
+        <div class="fun-card hobby-card">
+          <img src="books.jpg" alt="Reading hobby image">
+          <h3>📚 Reading</h3>
+          <p>
+            I like reading different kinds of books and exploring ideas through stories, concepts, and new perspectives.
+          </p>
+        </div>
+
+        <div class="fun-card hobby-card">
+          <img src="lang.jpg" alt="Languages hobby image">
+          <h3>🌍 Languages</h3>
+          <p>
+            I enjoy learning the basics of new languages and exploring different cultures through them.
+          </p>
+          <p style="margin-top:8px; font-size:0.95rem; color: var(--matcha-dark);">
+            日本語 • 中文 • Deutsch • संस्कृतम् • Italiano
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Let’s Connect</h2>
+      <p class="section-sub">
+        You can find me here.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3 style="color: var(--pink-dark); margin-bottom: 12px;">Find Me Online</h3>
+          <p>
+            I’d be happy to connect for creative work, web-related opportunities, digital content, or future projects.
+          </p>
+
+          <div class="contact-links">
+            <a href="https://instagram.com/akshayac.c" target="_blank">
+              Instagram → @akshayac.c
+            </a>
+            <a href="https://www.linkedin.com/in/akshaya-pemmaraju-4599bb1a9/" target="_blank">
+              LinkedIn → Akshaya Pemmaraju
+            </a>
+            <a href="https://thinkflowlearning.com" target="_blank">
+              Project → ThinkFlowLearning.com
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3 style="color: var(--matcha-dark); margin-bottom: 12px;">Final Note</h3>
+          <p>
+            I’m continuously learning, building, and improving my skills through hands-on work and creative projects.
+          </p>
+          <span class="tiny-jp">創造 • 创造 • Schaffen • सृजन • సృష్టి</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    designed with creativity, curiosity, and a soft retro feel ♡<br>
+    <a href="https://www.linkedin.com/in/akshaya-pemmaraju-4599bb1a9/" target="_blank">LinkedIn</a> •
+    <a href="https://instagram.com/akshayac.c" target="_blank">Instagram</a> •
+    <a href="https://thinkflowlearning.com" target="_blank">ThinkFlowLearning</a>
+  </footer>
+
+</body>
+
+</html>
